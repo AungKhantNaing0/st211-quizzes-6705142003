@@ -1,0 +1,6 @@
+username,password,valid
+student,example123,True
+tester,pass456,True
+guest,,False
+,example789,False
+,,False
